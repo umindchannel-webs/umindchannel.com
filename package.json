@@ -1,0 +1,26 @@
+{
+  "name": "umindchannel",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "postinstall": "node scripts/copy-shoelace-assets.mjs",
+
+    "cf:login": "wrangler login",
+    "cf:whoami": "wrangler whoami",
+    "cf:dev": "node scripts/cf-pages.mjs dev",
+    "cf:deploy": "node scripts/cf-pages.mjs deploy",
+
+    "gh:connect": "node scripts/connect-github.mjs"
+  },
+  "devDependencies": {
+    "vite": "^7.2.4",
+    "wrangler": "^3.0.0"
+  },
+  "dependencies": {
+    "@shoelace-style/shoelace": "^2.20.1"
+  }
+}
