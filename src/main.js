@@ -13,10 +13,15 @@ import '@shoelace-style/shoelace/dist/components/input/input.js';
 import '@shoelace-style/shoelace/dist/components/textarea/textarea.js';
 
 import './components/u-site.js';
+import './components/u-header.js';
+import './components/u-footer.js';
 import './components/u-parallax-section.js';
+import './components/u-network-section.js';
 import './components/u-home.js';
 import './components/u-contact.js';
 import './components/u-contact-page.js';
+import './components/u-about-page.js';
+import './components/u-network-page.js';
 
 // Shoelace loads icons and other assets from this base path.
 // The postinstall script copies them into public/shoelace-assets.
@@ -28,16 +33,31 @@ document.documentElement.classList.add('sl-theme-dark');
 const appRoot = document.querySelector('#app');
 
 const page = document.body?.dataset?.page ?? 'home';
+
+let template = `
+	<u-site>
+		<u-home></u-home>
+	</u-site>
+`;
+
 if (page === 'contact') {
-	appRoot.innerHTML = `
+	template = `
 		<u-site>
 			<u-contact-page></u-contact-page>
 		</u-site>
 	`;
-} else {
-	appRoot.innerHTML = `
+} else if (page === 'about') {
+	template = `
 		<u-site>
-			<u-home></u-home>
+			<u-about-page></u-about-page>
+		</u-site>
+	`;
+} else if (page === 'network') {
+	template = `
+		<u-site>
+			<u-network-page></u-network-page>
 		</u-site>
 	`;
 }
+
+appRoot.innerHTML = template;

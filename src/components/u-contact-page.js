@@ -1,6 +1,6 @@
 class UContactPage extends HTMLElement {
   connectedCallback() {
-    this.innerHTML = `
+    this.innerHTML = /*html*/ `
       <section class="section">
         <div class="container stack">
           <h1 style="margin:0;">Contact</h1>

@@ -2,7 +2,7 @@ class UContact extends HTMLElement {
   connectedCallback() {
     const email = this.getAttribute('email') ?? 'umindchannel@gmail.com';
 
-    this.innerHTML = `
+    this.innerHTML = /*html*/ `
       <sl-alert variant="success" open style="display:none;" id="success">
         <sl-icon slot="icon" name="check2-circle"></sl-icon>
         Message ready — we'll take it from here.

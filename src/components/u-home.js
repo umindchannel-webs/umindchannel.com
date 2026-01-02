@@ -26,29 +26,46 @@ class UHome extends HTMLElement {
         </div>
       </section>
 
-      <section id="about" class="section snap">
-        <div class="container stack">
-          <h2 style="margin:0;">About UMind</h2>
-          <p class="muted" style="margin:0; max-width:75ch;">
-            We partner with creators to develop consistent formats, sharpen storytelling, and scale production — without losing authenticity.
-          </p>
+      <u-parallax-section id="about" class="section snap about-parallax" aria-label="About UMind">
+        <div class="container parallax-inner">
+          <div class="parallax-copy">
+            <div class="about-head">
+              <img class="about-logo" src="/brand/umind-logo.jpg" alt="UMind Channel logo" />
+              <sl-badge variant="primary">About UMind</sl-badge>
+            </div>
+            <h2 style="margin:.5rem 0 0;">About UMind</h2>
+            <p class="muted" style="margin:.5rem 0 0; max-width:75ch;">
+              We build channels around ideas that feel like puzzles: clear setup, a twist, then the “aha”.
+            </p>
+            <p class="muted" style="margin:.5rem 0 0; max-width:75ch;">
+              From concept to packaging, we help creators ship consistently — with formats that viewers recognize and return to.
+            </p>
 
-          <div class="grid-3">
-            <sl-card>
-              <strong slot="header">Strategy</strong>
-              <div class="muted">Content pillars, series planning, and channel positioning.</div>
-            </sl-card>
-            <sl-card>
-              <strong slot="header">Production</strong>
-              <div class="muted">Editing support, packaging, and publishing workflows.</div>
-            </sl-card>
-            <sl-card>
-              <strong slot="header">Growth</strong>
-              <div class="muted">Thumbnail/title iteration and audience feedback loops.</div>
-            </sl-card>
+            <div class="grid-3" style="margin-top:1rem;">
+              <sl-card>
+                <strong slot="header">Strategy</strong>
+                <div class="muted">Series planning, positioning, and repeatable formats.</div>
+              </sl-card>
+              <sl-card>
+                <strong slot="header">Production</strong>
+                <div class="muted">Editing flow, pacing, and publish-ready workflows.</div>
+              </sl-card>
+              <sl-card>
+                <strong slot="header">Growth</strong>
+                <div class="muted">Titles/thumbnails, retention iteration, feedback loops.</div>
+              </sl-card>
+            </div>
+          </div>
+
+          <div class="about-right" aria-hidden="true">
+            <img class="about-logo-large" src="/brand/umind-logo.jpg" alt="" />
+          </div>
+
+          <div class="parallax-layers" aria-hidden="true">
+            <img class="layer layer-far" src="/images/network/umind-network-01.jpg" alt="" />
           </div>
         </div>
-      </section>
+      </u-parallax-section>
 
       <u-parallax-section class="section explorer snap" aria-label="Explorer">
         <div class="container parallax-inner">
@@ -63,15 +80,12 @@ class UHome extends HTMLElement {
             </p>
 
             <div style="margin-top: 1rem;">
-              <sl-button variant="warning" size="medium" href="https://www.youtube.com/@UMind-Puzzles" target="_blank" rel="noreferrer">More…</sl-button>
+              <sl-button variant="warning" size="medium" href="https://www.youtube.com/@UMind-Explorer" target="_blank" rel="noreferrer">More…</sl-button>
             </div>
           </div>
 
           <div class="parallax-layers" aria-hidden="true">
-            <img class="layer layer-far" src="/images/explorer/mind-explorer-02.png" alt="" />
-            <img class="layer layer-back layer-blend" src="/images/svg/explorer-stars.svg" alt="" />
-            <img class="layer layer-mid" src="/images/svg/explorer-planets.svg" alt="" />
-            <img class="layer layer-front" src="/images/svg/explorer-ship.svg" alt="" />
+            <img class="layer layer-far" src="/images/explorer/mind-explorer-02.jpg" alt="" />
           </div>
         </div>
       </u-parallax-section>
@@ -89,15 +103,12 @@ class UHome extends HTMLElement {
             </p>
 
             <div style="margin-top: 1rem;">
-              <sl-button variant="warning" size="medium" href="https://www.youtube.com/@UMind-Puzzles" target="_blank" rel="noreferrer">More…</sl-button>
+              <sl-button variant="warning" size="medium" href="https://www.youtube.com/@UMind-Tricked" target="_blank" rel="noreferrer">More…</sl-button>
             </div>
           </div>
 
           <div class="parallax-layers" aria-hidden="true">
-            <img class="layer layer-far" src="/images/tricked/tricked-hero-01.png" alt="" />
-            <img class="layer layer-back layer-blend" src="/images/svg/tricked-sparkles.svg" alt="" />
-            <img class="layer layer-mid" src="/images/svg/tricked-cards.svg" alt="" />
-            <img class="layer layer-front" src="/images/svg/tricked-hands.svg" alt="" />
+            <img class="layer layer-far" src="/images/tricked/tricked-hero-01.jpg" alt="" />
           </div>
         </div>
       </u-parallax-section>
@@ -115,42 +126,17 @@ class UHome extends HTMLElement {
             </p>
 
             <div style="margin-top: 1rem;">
-              <sl-button variant="warning" size="medium" href="https://www.youtube.com/@UMind-Puzzles" target="_blank" rel="noreferrer">More…</sl-button>
+              <sl-button variant="warning" size="medium" href="https://www.youtube.com/@UMind-Explained" target="_blank" rel="noreferrer">More…</sl-button>
             </div>
           </div>
 
           <div class="parallax-layers" aria-hidden="true">
-            <img class="layer layer-far" src="/images/explained/explained-02.png" alt="" />
-            <img class="layer layer-back layer-blend" src="/images/svg/explained-grid.svg" alt="" />
-            <img class="layer layer-mid" src="/images/svg/explained-numbers.svg" alt="" />
-            <img class="layer layer-front" src="/images/svg/explained-character.svg" alt="" />
+            <img class="layer layer-far" src="/images/explained/explained-02.jpg" alt="" />
           </div>
         </div>
       </u-parallax-section>
 
-      <section id="network" class="section snap">
-        <div class="container stack">
-          <h2 style="margin:0;">The network</h2>
-          <p class="muted" style="margin:0; max-width:75ch;">
-            A home for channels across learning, self-improvement, and thoughtful entertainment.
-          </p>
-
-          <div class="grid-3">
-            <sl-card>
-              <strong slot="header">Creators</strong>
-              <div class="muted">Join a network that respects your voice and your audience.</div>
-            </sl-card>
-            <sl-card>
-              <strong slot="header">Brands</strong>
-              <div class="muted">Collaborate on integrations that feel native to the story.</div>
-            </sl-card>
-            <sl-card>
-              <strong slot="header">Community</strong>
-              <div class="muted">Build long-term trust through consistency and clarity.</div>
-            </sl-card>
-          </div>
-        </div>
-      </section>
+      <u-network-section section-id="network"></u-network-section>
     `;
   }
 }
